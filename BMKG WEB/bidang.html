@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TIM - BMKG Makassar</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    /* ====== Tambahan CSS untuk tampilan tombol bidang ====== */
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: #eaf6fb;
+      color: #333;
+    }
+
+    header {
+      background-color: #0077b6;
+      color: white;
+      padding: 10px 0;
+      text-align: center;
+    }
+
+    header .logo {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+    }
+
+    header .logo img {
+      width: 70px;
+      height: 70px;
+    }
+
+    nav ul {
+      list-style: none;
+      padding: 0;
+      margin: 10px 0 0;
+      display: flex;
+      justify-content: center;
+      background-color: #0096c7;
+    }
+
+    nav ul li {
+      margin: 0 10px;
+    }
+
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 15px;
+      display: block;
+      border-radius: 5px;
+      transition: background 0.3s;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      background-color: #023e8a;
+    }
+
+    .content {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .content h2 {
+      color: #0077b6;
+    }
+
+    .content p {
+      color: #333;
+      margin-bottom: 25px;
+    }
+
+    /* Container tombol bidang */
+    .bidang-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 15px;
+      margin-top: 30px;
+    }
+
+    /* Tombol bidang */
+    .bidang-button {
+      background-color: #0077b6;
+      color: white;
+      border: none;
+      padding: 12px 25px;
+      border-radius: 8px;
+      font-size: 1.1em;
+      cursor: pointer;
+      width: 320px;
+      text-align: center;
+      transition: background 0.3s, transform 0.2s;
+    }
+
+    .bidang-button:hover {
+      background-color: #0096c7;
+      transform: scale(1.05);
+    }
+
+    footer {
+      background-color: #0077b6;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+
+
+
+<body>
+  <!-- ===== HEADER ===== -->
+  <header>
+    <div class="logo">
+      <img src="images/logo-bmkg.png" alt="Logo BMKG">
+      <h1>Balai IV BMKG Makassar</h1>
+    </div>
+
+    <nav>
+      <ul>
+        <li><a href="index.html">Beranda</a></li>
+        <li><a href="profil.html">Profil</a></li>
+        <li><a href="bidang.html" class="active">Bidang</a></li>
+        <li><a href="kegiatan.html">Kegiatan</a></li>
+        <li><a href="layanan.html">Layanan</a></li>
+        <li><a href="kontak.html">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== KONTEN UTAMA ===== -->
+  <section class="content">
+    <h2>Bidang di Balai IV BMKG Makassar</h2>
+    <p>Pilih salah satu bidang di bawah untuk melihat informasi dan profil pegawai.</p>
+
+    <div class="bidang-container">
+      <button class="bidang-button" onclick="location.href='bidang/meteorologi.html'">Bidang Meteorologi</button>
+      <button class="bidang-button" onclick="location.href='bidang/klimatologi.html'">Bidang Klimatologi</button>
+      <button class="bidang-button" onclick="location.href='bidang/geofisika.html'">Bidang Geofisika</button>
+      <button class="bidang-button" onclick="location.href='bidang/data.html'">Bidang Data & Informasi</button>
+      <button class="bidang-button" onclick="location.href='bidang/instrumentasi.html'">Bidang Instrumentasi</button>
+      <button class="bidang-button" onclick="location.href='bidang/observasi.html'">Bidang Observasi</button>
+      <button class="bidang-button" onclick="location.href='bidang/pelayanan.html'">Bidang Pelayanan Publik</button>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2025 Balai IV BMKG Makassar | Dikelola oleh Tim Internal</p>
+  </footer>
+</body>
+</html>

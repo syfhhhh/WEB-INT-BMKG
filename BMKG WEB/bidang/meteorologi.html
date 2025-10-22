@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bidang Meteorologi - BMKG Makassar</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .pegawai-container {
+      max-width: 700px;
+      margin: 30px auto;
+      text-align: center;
+    }
+    input {
+      padding: 10px;
+      width: 90%;
+      margin-bottom: 20px;
+      border: 1px solid #0077b6;
+      border-radius: 6px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    th, td {
+      border: 1px solid #0077b6;
+      padding: 10px;
+      text-align: left;
+    }
+    th {
+      background-color: #0077b6;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <img src="../images/logo-bmkg.png" alt="Logo BMKG">
+      <h1>Bidang Meteorologi</h1>
+    </div>
+  </header>
+
+  <section class="pegawai-container">
+    <h2>Daftar Pegawai Meteorologi</h2>
+    <input type="text" id="searchInput" placeholder="Cari pegawai berdasarkan nama...">
+    <table>
+      <thead>
+        <tr>
+          <th>Nama</th>
+          <th>Jabatan</th>
+          <th>NIP</th>
+        </tr>
+      </thead>
+      <tbody id="pegawaiList"></tbody>
+    </table>
+  </section>
+
+  <script>
+    async function loadPegawai() {
+      const res = await fetch("pegawai.json");
+      const data = await res.json();
+      const list = data.meteorologi;
+      const tbody = document.getElementById("pegawaiList");
+      const searchInput = document.getElementById("searchInput");
+
+      function renderList(filter = "") {
+        tbody.innerHTML = "";
+        list
+          .filter(p => p.nama.toLowerCase().includes(filter.toLowerCase()))
+          .forEach(p => {
+            const row = `<tr><td>${p.nama}</td><td>${p.jabatan}</td><td>${p.nip}</td></tr>`;
+            tbody.innerHTML += row;
+          });
+      }
+
+      searchInput.addEventListener("input", e => renderList(e.target.value));
+      renderList();
+    }
+
+    loadPegawai();
+  </script>
+
+  <footer>
+    <p>© 2025 Balai IV BMKG Makassar</p>
+  </footer>
+</body>
+</html>

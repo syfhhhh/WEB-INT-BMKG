@@ -1,0 +1,131 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e9f6fb;
+  color: #333;
+}
+
+header {
+  background-color: #0078b7;
+  color: white;
+  text-align: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+nav {
+  background-color: #006aa3;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  padding: 10px 0;
+  margin: 0;
+  gap: 25px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+nav a:hover,
+nav a.active {
+  color: #ffeb3b;
+}
+
+.header-content {
+  background-color: #bde9f9;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* Rata kiri */
+  padding: 50px 80px; /* Tambah sedikit jarak dari tepi kiri */
+  gap: 20px;
+  border-bottom-left-radius: 15px;
+  border-bottom-right-radius: 35px;
+}
+
+.header-content .logo {
+  height: 60px; /* Ukuran header disamakan dengan halaman Profil */
+  width: auto;
+}
+
+.header-content h1 {
+  font-size: 24px;
+  color: #002b6b;
+  margin-bottom: 5px;
+}
+
+.header-content p {
+  font-size: 14px;
+  color: #333;
+  margin: 0;
+}
+
+/* ===== KONTEN ===== */
+main.content {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+main.content h2 {
+  color: #0078b7;
+  font-size: 26px;
+  margin-bottom: 15px;
+}
+
+main.content p {
+  max-width: 800px;
+  margin: 0 auto;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ===== BIDANG SECTION ===== */
+.bidang-section {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 40px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+.bidang-card {
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 25px;
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.3s;
+}
+
+.bidang-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+}
+
+.bidang-card h3 {
+  color: #0078b7;
+  font-size: 18px;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background-color: #0078b7;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 40px;
+  font-size: 14px;
+}

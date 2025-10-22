@@ -1,0 +1,24 @@
+{
+  "meteorologi": [
+    { "nama": "Andi Rahman", "jabatan": "Analis Cuaca", "nip": "19870123 201001 1 001" },
+    { "nama": "Siti Marlina", "jabatan": "Prakirawan Cuaca", "nip": "19900211 201503 2 002" }
+  ],
+  "klimatologi": [
+    { "nama": "Dedi Santoso", "jabatan": "Analis Iklim", "nip": "19891203 201201 1 003" }
+  ],
+  "geofisika": [
+    { "nama": "Rina Wulandari", "jabatan": "Ahli Geofisika", "nip": "19870515 200901 2 004" }
+  ],
+  "observasi": [
+    { "nama": "Budi Saputra", "jabatan": "Petugas Observasi", "nip": "19950114 202002 1 005" }
+  ],
+  "instrumentasi": [
+    { "nama": "Samsul Hadi", "jabatan": "Teknisi Instrumentasi", "nip": "19911020 201706 1 006" }
+  ],
+  "pelayanan": [
+    { "nama": "Lina Kartika", "jabatan": "Staff Pelayanan Data", "nip": "19921222 201501 2 007" }
+  ],
+  "data": [
+    { "nama": "Ahmad Yusuf", "jabatan": "Administrator Data", "nip": "19890617 201009 1 008" }
+  ]
+}
